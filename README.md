@@ -91,6 +91,7 @@ A curated, community-driven list of awesome programming resources, tutorials, to
 *   [Pro Git Book](https://git-scm.com/book/en/v2) - The entire Pro Git book by Scott Chacon and Ben Straub, available online for free.
 *   [Learn Git Branching](https://learngitbranching.js.org/) - A highly visual and interactive game to help developers master Git branching commands.
 *   [Oh My Git!](https://ohmygit.org/) - An open-source game that introduces players to the internal structures and mechanics of Git.
+*   [Developer Toolkit A–Z](https://github.com/uniqueopensource/developerfieldbook) - Role-based starter paths and tool comparisons for developers choosing what to learn and install.
 
 ---
 
